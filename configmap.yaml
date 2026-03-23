@@ -1,0 +1,10 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: configmap
+data:
+ restaurantdb_url: jdbc:postgresql://my-database-instance.croea6eoswkw.ap-south-1.rds.amazonaws.com:5432/restaurantdb
+ foodcataloguedb_url: jdbc:postgresql://my-database-instance.croea6eoswkw.ap-south-1.rds.amazonaws.com:5432/foodcataloguedb
+ userdb_url: jdbc:postgresql://my-database-instance.croea6eoswkw.ap-south-1.rds.amazonaws.com:5432/userdb
+ orderdb_url: mongodb+srv://admin:admin123@atlas-cluster.h439kak.mongodb.net/?appName=atlas-cluster
+ eureka_server_address: http://eureka-0.eureka-service:8761/eureka
